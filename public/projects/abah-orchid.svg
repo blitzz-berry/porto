@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-labelledby="title desc">
+  <title id="title">Abah Orchid E-Commerce thumbnail</title>
+  <desc id="desc">E-commerce storefront with orchid product cards and inventory list.</desc>
+  <rect width="1200" height="750" fill="#365314"/>
+  <rect x="96" y="94" width="1008" height="562" rx="30" fill="#f7fee7"/>
+  <rect x="148" y="150" width="904" height="64" rx="18" fill="#4d7c0f"/>
+  <circle cx="200" cy="182" r="18" fill="#facc15"/>
+  <rect x="246" y="172" width="180" height="20" rx="10" fill="#ecfccb"/>
+  <rect x="148" y="260" width="258" height="310" rx="22" fill="#ffffff"/>
+  <rect x="472" y="260" width="258" height="310" rx="22" fill="#ffffff"/>
+  <rect x="796" y="260" width="258" height="310" rx="22" fill="#ffffff"/>
+  <path d="M277 438c-48-70-4-150 70-122-18 28-42 44-70 122Z" fill="#a3e635"/>
+  <path d="M277 438c-70-48-80-138-4-150 8 34 10 74 4 150Z" fill="#84cc16"/>
+  <path d="M601 438c-48-70-4-150 70-122-18 28-42 44-70 122Z" fill="#bef264"/>
+  <path d="M601 438c-70-48-80-138-4-150 8 34 10 74 4 150Z" fill="#65a30d"/>
+  <path d="M925 438c-48-70-4-150 70-122-18 28-42 44-70 122Z" fill="#a3e635"/>
+  <path d="M925 438c-70-48-80-138-4-150 8 34 10 74 4 150Z" fill="#4d7c0f"/>
+  <rect x="190" y="514" width="174" height="18" rx="9" fill="#365314"/>
+  <rect x="514" y="514" width="174" height="18" rx="9" fill="#365314"/>
+  <rect x="838" y="514" width="174" height="18" rx="9" fill="#365314"/>
+  <rect x="190" y="544" width="110" height="14" rx="7" fill="#f59e0b"/>
+  <rect x="514" y="544" width="110" height="14" rx="7" fill="#f59e0b"/>
+  <rect x="838" y="544" width="110" height="14" rx="7" fill="#f59e0b"/>
+</svg>

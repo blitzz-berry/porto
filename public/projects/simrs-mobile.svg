@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-labelledby="title desc">
+  <title id="title">SIMRS Mobile App thumbnail</title>
+  <desc id="desc">Mobile hospital management screen with medical cards.</desc>
+  <rect width="1200" height="750" fill="#1d4ed8"/>
+  <rect x="396" y="70" width="408" height="610" rx="54" fill="#0f172a"/>
+  <rect x="428" y="112" width="344" height="526" rx="32" fill="#f8fafc"/>
+  <rect x="470" y="160" width="160" height="22" rx="11" fill="#2563eb"/>
+  <rect x="470" y="214" width="260" height="82" rx="18" fill="#dbeafe"/>
+  <path d="M584 232v46M561 255h46" stroke="#1d4ed8" stroke-width="16" stroke-linecap="round"/>
+  <rect x="470" y="332" width="260" height="74" rx="18" fill="#e0f2fe"/>
+  <rect x="496" y="360" width="116" height="14" rx="7" fill="#0369a1"/>
+  <rect x="470" y="432" width="260" height="74" rx="18" fill="#dcfce7"/>
+  <rect x="496" y="460" width="154" height="14" rx="7" fill="#15803d"/>
+  <rect x="470" y="532" width="260" height="50" rx="18" fill="#f59e0b"/>
+  <circle cx="258" cy="246" r="82" fill="#60a5fa" opacity=".85"/>
+  <circle cx="942" cy="494" r="108" fill="#fbbf24" opacity=".8"/>
+</svg>
