@@ -18,8 +18,8 @@ const projects = [
     description:
       "AI face-recognition attendance system with biometric validation, admin reporting, and practical anti-fraud workflow design.",
     image: "/projects/pelita-attendance.svg",
-    tech: ["Next.js", "Laravel", "Face Recognition", "MySQL"],
-    demo: "https://example.com/pelita-smart-attendance",
+    tech: ["Laravel", "Livewire", "Face Recognition", "MySQL"],
+    demo: "https://https://absensi-pelita.my.id/",
     github: "https://github.com/aliefilham/pelita-smart-attendance"
   },
   {
